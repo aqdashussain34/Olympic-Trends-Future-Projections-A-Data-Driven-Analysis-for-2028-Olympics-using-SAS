@@ -1,0 +1,16 @@
+                            Updated Master Table (country cleanup + gender + medal scoring)
+
+
+ country_name     discipline_title             event_title  medal_type      gender  MEDAL_COUNT  MEDAL_POINTS  game_year
+-------------  -------------------  ----------------------  ----------  ----------  -----------  ------------  ---------
+United States  Swimming             100m Freestyle Women    GOLD        Female                1             3       2020
+United States  Swimming             100m Freestyle Women    SILVER      Female                1             2       2020
+China          Table Tennis         Singles Men             GOLD        Male                  1             3       2020
+France         Judo                 -73kg Men               BRONZE      Male                  1             1       2020
+Russia         Rhythmic Gymnastics  Group All-Around Women  GOLD        Female                1             3       2020
+Germany        Cycling              Team Sprint Men                     Male                  0             0       2020
+China          Diving               10m Platform Women      GOLD        Female                1             3       2016
+Australia      Swimming             200m IM Men             BRONZE      Male                  1             1       2016
+Great Britain  Athletics            4x100m Relay Mixed      SILVER      Mixed Team            1             2       2020
+United States  Basketball           Team Men                GOLD        Male                  1             3       2016
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_summary_statistics",
+  "source_file": "DA6223_Final_project_V1.sas",
+  "source_blob_sha": "8f00bbeb40015a038a1f571a21d2d7931d82fba7",
+  "source_commit": "5bb3d4da2527c0545a637d361d4ebb0f80abe619",
+  "notes": "Summary Statistics node (lines 397-454): PROC SORT by gender then PROC MEANS of athlete_year_birth (mean/std/min/max/n/nmiss) classed by game_year, by gender. Mocked WORK.UPDATED_MASTER_TABLE with 12 rows covering the 3 columns the node actually reads (athlete_year_birth, game_year, gender); PROC SORT/PROC MEANS statements are verbatim from the original EG-exported node."
+}

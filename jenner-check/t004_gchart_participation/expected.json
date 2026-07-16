@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-16T18:55:00Z",
+  "_captured_run_id": "r_75323d6bf0954a989863df128f96c724",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote updated_master_table (12 rows, 2 columns).",
+    "NOTE: View WORK.SORTTempTableSorted created.",
+    "NOTE: AXIS1 statement processed.",
+    "NOTE: AXIS2 statement processed.",
+    "NOTE: PROC GCHART data=WORK.SORTTempTableSorted"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

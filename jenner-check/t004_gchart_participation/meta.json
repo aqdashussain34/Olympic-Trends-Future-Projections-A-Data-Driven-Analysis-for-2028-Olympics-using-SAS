@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_gchart_participation",
+  "source_file": "DA6223_Final_project_V1.sas",
+  "source_blob_sha": "8f00bbeb40015a038a1f571a21d2d7931d82fba7",
+  "source_commit": "5bb3d4da2527c0545a637d361d4ebb0f80abe619",
+  "notes": "Bar Chart node (lines 464-533): PROC SQL VIEW over the joined master table, AXIS1/AXIS2 style statements, then PROC GCHART grouped VBAR of gender by game_year. Mocked WORK.UPDATED_MASTER_TABLE with the two columns this node reads (gender, game_year), 12 rows. The sibling 'Bar Chart 1' node (medal_count sum chart, lines 543-615) reuses the same WORK.SORTTempTableSorted view name guarded by the EG-boilerplate %_eg_conditional_dropds macro, which hits a Jenner EXIST()-member-type bug (filed as a regression test upstream in our engine tracker); this bundle ships only the first, cleanly-passing chart node."
+}

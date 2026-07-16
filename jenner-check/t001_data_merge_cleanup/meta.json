@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_merge_cleanup",
+  "source_file": "DA6223_Final_project_V1.sas",
+  "source_blob_sha": "8f00bbeb40015a038a1f571a21d2d7931d82fba7",
+  "source_commit": "5bb3d4da2527c0545a637d361d4ebb0f80abe619",
+  "notes": "Data_Merging + Data Standardization nodes (lines 301-385): joins olympic_results/olympic_hosts/olympic_athletes, filters to Summer 2000-2020, normalizes country names (ROC->Russia, GDR->Germany, etc.), classifies gender from event_title, and scores medal_count/medal_points. Mocked all three source tables via small DATALINES sets matching the author's column schema (10/2/7 rows); join/filter/CASE logic is verbatim from the original script."
+}
