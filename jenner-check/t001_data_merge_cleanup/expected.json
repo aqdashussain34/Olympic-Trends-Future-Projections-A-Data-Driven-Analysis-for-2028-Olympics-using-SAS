@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-16T18:45:00Z",
+  "_captured_run_id": "r_cb9cc216cb1c4200b11a765273af02f8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table Olympics_results_1 created.",
+    "NOTE: Table joined_table created.",
+    "NOTE: Table master_joined_table created.",
+    "NOTE: Wrote filtered_table (10 rows, 18 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

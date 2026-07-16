@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T18:50:00Z",
+  "_captured_run_id": "r_35cf2c20b6a2460b91f3fc1f758c331e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote updated_master_table (12 rows, 3 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote WORK.SORTTempTableSorted (12 rows, 3 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

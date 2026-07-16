@@ -1,0 +1,22 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA updated_master_table
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote updated_master_table (12 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: View WORK.SORTTempTableSorted created.
+NOTE: PROC SQL statement used.
+NOTE: NOTE: AXIS1 statement processed.
+NOTE: NOTE: AXIS2 statement processed.
+NOTE: Option TITLE changed to Male/Female Participation from 2000-2020.
+NOTE: PROC GCHART data=WORK.SORTTempTableSorted
+
+NOTE: ODS plot written: gchart_vbar.spec.json
